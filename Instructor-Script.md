@@ -30,6 +30,24 @@ FOR EXAMPLE: "Okay, you need to | bler-skoon (slide) | the | wolt-ern (yellow) |
 
 OPENING:
 
-"Oh, uh he-hello. So the bad news is that your captain been sucked out of an airlock. BUT the good news is you are now the captain of this fine vessel. Congratulations! Woohoo. Now the recommended amount of flight hours is 400 and you haaaave... Well, 15 seconds. Not to worry, not to worry, I have an instruction manual here, and I will be helping you through this. However, my translation matrix has some coffee spilt on it right now so I'm going to be reading you the instructions in d'blergnosk and you just use your translation matrix to, well uh, translate."
+"Oh, uh he-hello. So the bad news is that your captain been sucked out of an airlock. BUT the good news is you are now the captain of this fine vessel. Congratulations! Woohoo. Now the recommended amount of flight experience is 400 hours and you haaaave... Well, 15 seconds. Not to worry, not to worry, I have an instruction manual here, and I will be helping you through this. However, my translation matrix has some coffee spilt on it right now so I'm going to be reading you the instructions in d'blergnosk and you just use your translation matrix to, well uh, translate."
+
+MISTAKE:
+
+"Uh okay, don't panic, you probably didn't need that wing.", "No, that isn't what I said. I think that isn't what I said.", "Ooh not that one. Just uh, ignore the explosions I guess."
 
 
+COMPLETING A TASK:
+
+"Well while you're doing that I should probably get in contact with support."
+
+"Hello? He-hello? Oh. I'm on hold."
+
+"Okay I tried the second support number but they all spoke Ki'plitorian, still on hold with the first one though!"
+
+"You're doing a great job, doing a great job. OH, and you flying the ship, you're doing good too."
+
+
+VICTORY:
+
+"Oh boy, I think we've done it. We're alive. Well, you're alive, I've been fine this whole time. Anyway I got through to support and they recommended turning it off an on. But it's a quantum ship, it's already off and on."
