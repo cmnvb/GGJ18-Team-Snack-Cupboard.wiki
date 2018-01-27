@@ -43,15 +43,21 @@ NARRATIVE STEPS:
 
 "Oh I think they've picked up. Hello? He-hello? I've uh, kom-derred my zin-tar and- Oh. I'm on hold."
 
+"We'll be fine, I'll just think back to my training. From earlier this morning."
+
 "I managed to find a towel but I am just -smudging-. Oh boy this is not making things better."
 
 "Okay I tried the second support number but they only spoke Ki'plitorian, still on hold with the first one though!"
 
 (Talking to himself) "You're doing a great job, doing a great job. OH, and you flying the ship, you're doing good too."
 
+"Good, engine temperatures are critical. That sounds bad but they were supercritical."
+
 "Alright we got this. I guess we're both having one heck of a first day, huh?"
 
-"Nearly there, nearly there. Explosion risk might almost be below safe levels."
+"Nearly there, nearly there. Explosion risk might almost be below safe levels?"
+
+"This is it, just a few more and the ship should be under control."
 
 
 VICTORY:
