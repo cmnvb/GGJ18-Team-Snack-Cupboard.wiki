@@ -37,15 +37,21 @@ MISTAKE:
 "Uh okay, don't panic, you probably didn't need that wing.", "No, that isn't what I said. I think that isn't what I said.", "Ooh not that one. Just uh, ignore the explosions I guess."
 
 
-COMPLETING A TASK:
+NARRATIVE STEPS:
 
-"Well while you're doing that I should probably get in contact with support."
+"Well while you're doing that I should probably call someone about this translation matrix or like, get a towel."
 
-"Hello? He-hello? Oh. I'm on hold."
+"Oh I think they've picked up. Hello? He-hello? I've uh, kom-derred my zin-tar and- Oh. I'm on hold."
 
-"Okay I tried the second support number but they all spoke Ki'plitorian, still on hold with the first one though!"
+"I managed to find a towel but I am just -smudging-. Oh boy this is not making things better."
 
-"You're doing a great job, doing a great job. OH, and you flying the ship, you're doing good too."
+"Okay I tried the second support number but they only spoke Ki'plitorian, still on hold with the first one though!"
+
+(Talking to himself) "You're doing a great job, doing a great job. OH, and you flying the ship, you're doing good too."
+
+"Alright we got this. I guess we're both having one heck of a first day, huh?"
+
+"Nearly there, nearly there. Explosion risk might almost be below safe levels."
 
 
 VICTORY:
